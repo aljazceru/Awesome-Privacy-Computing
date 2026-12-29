@@ -111,6 +111,9 @@
 - [Pantheon: Private Retrieval from Public Key-Value Store, VLDB'22](https://dl.acm.org/doi/10.14778/3574245.3574251)
 - [One Server for the Price of Two: Simple and Fast Single-Server Private Information Retrieval, USENIX Security'23](https://www.usenix.org/system/files/sec23summer_27-henzinger-prepub.pdf), [code](https://github.com/ahenzinger/simplepir)
 - [FrodoPIR: Simple, Scalable, Single-Server Private Information Retrieval, PETS'23](https://petsymposium.org/popets/2023/popets-2023-0022.pdf), [code](https://github.com/brave-experiments/frodo-pir)
+- [HintlessPIR](https://github.com/google/hintless_pir) - Google's single-server PIR without offline client hints.
+- [ohttp](https://github.com/martinthomson/ohttp) - Rust implementation of Oblivious HTTP (RFC 9458) separating client identity from request payloads.
+- [One Shuffler for the Price of Two: Practical PIR in the Shuffle Model of DP, ePrint'26](https://eprint.iacr.org/2026/3485)
 
 #### 1.1.8 Multiparty ECDSA signing
 - [Fast Secure Multiparty ECDSA with Practical Distributed Key Generation and Applications to Cryptocurrency Custody, CCS'18](https://eprint.iacr.org/2018/987), [code: Blockchain-Crypto-MPC](https://github.com/unbound-tech/blockchain-crypto-mpc)
@@ -141,8 +144,6 @@
 ## 1.4 Courses
 
 - [Cryptographic Computing Course](http://orlandi.dk/crycom)
-- [FHE-MPC Advanced Grad Course](https://homes.esat.kuleuven.be/~nsmart/FHE-MPC/)
-- [Secure Computation](http://drona.csa.iisc.ernet.in/~arpita/SecureComputation15.html)
 - [Secure Multi-Party Computation at Scale](https://piazza.com/bu/fall2017/cs591v1/home)
 - [The 1st BIU Winter School on Secure Computation and Efficiency](https://cyber.biu.ac.il/event/the-1st-biu-winter-school/)
 - [The 5th BIU Winter School on Advances in Practical Multiparty Computation](https://cyber.biu.ac.il/event/the-5th-biu-winter-school/)
@@ -158,15 +159,21 @@
 - [CrypTen](https://github.com/facebookresearch/CrypTen), [link](https://crypten.ai/)
 - [EMP-toolkit](https://github.com/emp-toolkit),  (emp-[ag2pc|m2pc|agmpc]) | eprint: [2017/189](https://eprint.iacr.org/2017/189), [2016/762](https://eprint.iacr.org/2016/762), [2017/030](https://eprint.iacr.org/2017/030).
 - [Fancy-Garbling](https://github.com/spaceships/fancy-garbling), [2016/969](https://eprint.iacr.org/2016/969).
-- [FRESCO](http://fresco.readthedocs.io/en/latest/) , [Practice'15](http://practice-project.eu/downloads/publications/D22.1-State-of-the-art-analysis-PU-V1.1.pdf).
+- [FRESCO](http://fresco.readthedocs.io/en/latest/).
 - [HoneyBadgerMPC](https://github.com/initc3/HoneyBadgerMPC)
 - [JIFF](https://github.com/multiparty/jiff/), [link](https://multiparty.org/jiff/).
 - [MP-SPDZ](https://github.com/data61/MP-SPDZ), [documentation](https://mp-spdz.readthedocs.io/en/latest/) | eprint: [2020/512](https://eprint.iacr.org/2020/521)
 - [MPyC](https://www.win.tue.nl/~berry/mpyc/), [TPMPC'18](https://www.win.tue.nl/~berry/mpyc/TPMPC2018.pdf).
-- [Obliv-C](http://oblivc.org/), [2015/1153](http://eprint.iacr.org/2015/1153).
-- [SCALE-MAMBA](https://homes.esat.kuleuven.be/~nsmart/SCALE/), [link](https://homes.esat.kuleuven.be/~nsmart/SCALE/Documentation.pdf).
-- [Sharemind](https://sharemind.cyber.ee/), [Cyber'13](https://cyber.ee/research/theses/roman_jagomagis_msc.pdf).
+- [Obliv-C](http://oblivc.org/), [2015/1153](https://eprint.iacr.org/2015/1153).
+- [SCALE-MAMBA](https://github.com/KULeuven-COSIC/SCALE-MAMBA).
+- [Sharemind](https://sharemind.cyber.ee/).
 - [swanky](https://github.com/GaloisInc/swanky), [Tf-encrypted](https://github.com/mortendahl/tf-encrypted/)
+- [SecretFlow](https://github.com/secretflow/secretflow) - Unified framework for privacy-preserving data analysis and machine learning across MPC, FL, and TEE.
+- [SPU](https://github.com/secretflow/spu) - SecretFlow's Secure Processing Unit compiler and runtime for provable MPC execution.
+- [co-snarks](https://github.com/TaceoLabs/co-snarks) - Tooling for collaborative SNARKs (MPC + ZK) over Circom and Noir circuits.
+- [Carbyne Stack](https://github.com/carbynestack/carbynestack) - Cloud-native open-source secure multiparty computation stack.
+- [Nillion nilVM](https://github.com/NillionNetwork/nilvm) - Blind computation virtual machine for MPC-based private compute.
+- [Arcium](https://github.com/arcium-hq/examples) - Confidential computing network and developer examples for encrypted MPC applications.
 
 
 # 2 Federated Learning (FL)
@@ -187,12 +194,48 @@
 * [FLGUARD: Secure and Private Federated Learning, Cryptology Eprint'21](https://eprint.iacr.org/2021/025)
 * [Biscotti: A Blockchain System for Private and Secure Federated Learning, TPDS'21](https://ieeexplore.ieee.org/document/9292450)
 * [POSEIDON: Privacy-Preserving Federated Neural Network Learning, NDSS'21](https://arxiv.org/abs/2009.00349)
+* [Flower](https://github.com/flwrlabs/flower) - Open-source federated AI and privacy-preserving distributed training framework.
 
 
 # 3 Trusted Execution Environment (TEE)
 
+## 3.1 Confidential AI & TEE Frameworks
+
 - [dstack](https://github.com/Dstack-TEE/dstack) - Confidential computing framework for privacy-preserving deployment of containerized applications using Intel TDX and NVIDIA Confidential Computing.
 - [Confidential Inference Directory](https://confidentialinference.net) - Compare TEE-based AI inference providers by models, pricing, and live attestation evidence.
+- [NVIDIA nvTrust](https://github.com/NVIDIA/nvtrust) - Open-source attestation SDK and tools for NVIDIA Confidential Computing on H100/B200 GPUs.
+- [NVIDIA GPU Admin Tools](https://github.com/NVIDIA/gpu-admin-tools) - Official GPU administration utilities including Confidential Computing controls for NVIDIA H100+ GPUs.
+- [Confidential Containers](https://github.com/confidential-containers/confidential-containers) - CNCF project enabling cloud-native confidential computing for Kubernetes workloads across Intel TDX, AMD SEV-SNP, and SGX.
+- [Contrast](https://github.com/edgelesssys/contrast) - Confidential Kubernetes deployment and attestation management platform by Edgeless Systems.
+- [Project Oak](https://github.com/project-oak/oak) - Framework for building verifiable, confidential distributed systems and AI services on hardware TEEs.
+- [Microsoft CCF](https://github.com/microsoft/CCF) - Confidential Consortium Framework for building high-throughput, auditable services inside TEEs.
+- [Intel Confidential Computing Zoo](https://github.com/intel/confidential-computing-zoo) - Reference confidential computing and confidential AI solutions for Intel TDX, SGX, and HEXL.
+- [Canonical TDX](https://github.com/canonical/tdx) - Ubuntu tooling and reference stack for deploying Intel TDX confidential VMs.
+- [NEAR AI Cloud API](https://github.com/nearai/cloud-api) - OpenAI-compatible API for private, TEE-verifiable AI inference.
+- [Nillion nilCC](https://github.com/NillionNetwork/nilcc) - Bare-metal TEE workload orchestration for confidential compute and AI.
+- [x0ne-Engine](https://github.com/x0ne-labs/x0ne-Engine) - Independent confidential AI engine running open models in hardware TEEs with client-side hardware verification and end-to-end encryption.
+- [EphemeralML](https://github.com/cyntrisec/EphemeralML) - Independent confidential AI inference runtime with cryptographic proof of ephemeral execution inside TEEs.
+
+## 3.2 Attestation Libraries & Verifiers
+
+- [Trustee](https://github.com/confidential-containers/trustee) - Attestation and secret-delivery components (KBS/AS) for Confidential Containers.
+- [Intel DCAP](https://github.com/intel/confidential-computing.tee.dcap) - Intel Data Center Attestation Primitives for SGX and TDX quote generation and verification.
+- [go-tdx-guest](https://github.com/google/go-tdx-guest) - Go library for Linux `/dev/tdx-guest` quote generation and Intel TDX attestation verification.
+- [go-sev-guest](https://github.com/google/go-sev-guest) - Go library for Linux `/dev/sev-guest` and AMD SEV-SNP attestation report verification.
+- [snpguest](https://github.com/virtee/snpguest) - Rust CLI and library for AMD SEV-SNP guest attestation and certificate verification.
+- [AWS Nitro Enclaves NSM API](https://github.com/aws/aws-nitro-enclaves-nsm-api) - Rust library for interacting with the AWS Nitro Secure Module (NSM) for enclave attestation.
+- [Veraison Services](https://github.com/veraison/services) - Open-source RATS-compliant attestation verification services supporting Arm CCA, Intel TDX, and AMD SEV-SNP.
+- [rust-ccatoken](https://github.com/veraison/rust-ccatoken) - Rust implementation of Arm Confidential Compute Architecture (Arm CCA) attestation token parsing and verification.
+- [Reticle](https://github.com/prem-research/reticle) - Independent hardware attestation stack for AMD SEV-SNP, Intel TDX, and NVIDIA GPU verification via REST API.
+- [Phala DCAP-QVL](https://github.com/Phala-Network/dcap-qvl) - Pure-Rust Intel SGX/TDX DCAP quote verification library.
+
+## 3.3 Verifiable Proxies, Gateways & Model Packaging
+
+- [Encrypted HTTP Body Protocol (EHBP)](https://github.com/tinfoilsh/encrypted-http-body-protocol) - HPKE-based protocol for end-to-end encrypting HTTP request and response bodies to attested enclaves.
+- [tinfoil-go](https://github.com/tinfoilsh/tinfoil-go) - Go OpenAI-compatible client with client-side TEE attestation verification and encrypted transport.
+- [tinfoil-js](https://github.com/tinfoilsh/tinfoil-js) - TypeScript/JavaScript OpenAI-compatible client with browser and Node TEE attestation verification.
+- [modelwrap](https://github.com/tinfoilsh/modelwrap) - Reproducible `dm-verity` read-only packaging for Hugging Face models in confidential VMs.
+- [CIRCL](https://github.com/cloudflare/circl) - Cloudflare's Go cryptographic library with post-quantum ML-KEM, X-Wing hybrid KEM, and HPKE primitives.
 
 # 4 Homomorphic Encryption (HE)
 
@@ -200,7 +243,6 @@
 
 Libraries that can be used to implement applications using (Fully) Homomorphic Encryption.
 - [Microsoft SEAL](https://github.com/microsoft/SEAL) - C++ FHE library implementing BFV and CKKS schemes.
-- [HEAAN](https://github.com/snucrypto/HEAAN) -  Scheme with native support for fixed point approximate arithmetic.
 - [HElib](https://github.com/HomEnc/HElib) - BGV scheme with bootstrapping and the Approximate Number CKKS scheme.
 - [lattigo](https://github.com/ldsec/lattigo) - Go library for lattice-based crypto that implements various schemes.
 - [PALISADE](https://palisade-crypto.org/software-library) - lattice encryption library.
@@ -209,6 +251,11 @@ Libraries that can be used to implement applications using (Fully) Homomorphic E
 - [concrete](https://github.com/zama-ai/concrete) - Rust FHE library that implements Zama's variant of TFHE.
 - [Cupcake](https://github.com/facebookresearch/Cupcake) - Facebook's Rust library for the (additive version of the) Fan-Vercauteren scheme.
 - [HEhub](https://github.com/primihub/hehub) - A library for homomorphic encryption and its applications
+- [TFHE-rs](https://github.com/zama-ai/tfhe-rs) - Pure-Rust implementation of the TFHE scheme for Boolean and integer arithmetic over encrypted data.
+- [OpenFHE](https://github.com/openfheorg/openfhe-development) - Open-source C++ FHE library supporting BGV, BFV, CKKS, DM/FHEW, and CGGI/TFHE.
+- [HEIR](https://github.com/google/heir) - Google's MLIR-based compiler toolchain for homomorphic encryption.
+- [Swift Homomorphic Encryption](https://github.com/apple/swift-homomorphic-encryption) - Apple's open-source Swift library for BFV homomorphic encryption and private information retrieval.
+- [Liberate.FHE](https://github.com/Desilo/liberate-fhe) - GPU-accelerated Python/CUDA CKKS library built for practical FHE workloads.
 
 ## 4.2 FHE Applications
 - [OpenMined](https://github.com/OpenMined) - Decentralized data ownership & intelligence based on HE and deep / federated learning.
@@ -218,6 +265,8 @@ Libraries that can be used to implement applications using (Fully) Homomorphic E
 	- [syft.js](https://github.com/OpenMined/syft.js) - JavaScript library for the web part of the OpenMined's open-source ecosystem.
 - [Rosetta](https://github.com/LatticeX-Foundation/Rosetta) - A privacy-preserving framework based on TensorFlow.
 - [tf-encrypted](https://github.com/tf-encrypted/tf-encrypted) - Bridge between TensorFlow and the [Microsoft SEAL](#SEAL) library.
+- [Concrete ML](https://github.com/zama-ai/concrete-ml) - Privacy-preserving ML framework using FHE with scikit-learn, PyTorch, and ONNX bindings.
+- [Orion](https://github.com/baahl-nyu/orion) - Framework extending PyTorch to Fully Homomorphic Encryption for deep learning inference.
 
 ## 4.3 FHE Papers
 
@@ -233,7 +282,7 @@ Libraries that can be used to implement applications using (Fully) Homomorphic E
 - [Faster packed homomorphic operations and efficient circuit bootstrapping for TFHE, ASIACRYPT'17](http://link.springer.com/10.1007/978-3-319-70694-8_14)
 - [Homomorphic Encryption for Arithmetic of Approximate Numbers, ASIACRYPT'17](http://link.springer.com/10.1007/978-3-319-70694-8_15)
 - [A Full RNS Variant of FV Like Somewhat Homomorphic Encryption Schemes, SAC'17](http://link.springer.com/10.1007/978-3-319-69453-5_23)
-- [Faster packed homomorphic operations and efficient circuit bootstrapping for TFHE, ASIACRYPT'17](10.1007/978-3-319-70694-8_14)
+- [Faster packed homomorphic operations and efficient circuit bootstrapping for TFHE, ASIACRYPT'17](https://doi.org/10.1007/978-3-319-70694-8_14)
 - [Faster homomorphic linear transformations in HElib, CRYPTO'18](http://link.springer.com/10.1007/978-3-319-96884-1_4)
 - [Bootstrapping for Approximate Homomorphic Encryption, EUROCRYPT'18](https://link.springer.com/chapter/10.1007/978-3-319-78381-9_14)
 - [An Improved RNS Variant of the BFV Homomorphic Encryption Scheme, CT-RSA'19](http://link.springer.com/10.1007/978-3-030-12612-4_5)
@@ -293,7 +342,6 @@ Libraries that can be used to implement applications using (Fully) Homomorphic E
 
 - [The Algorithmic Foundations of Differential Privacy](https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf), by Cynthia Dwork and Aaron Roth
 - [The Complexity of Differential Privacy](https://privacytools.seas.harvard.edu/files/privacytools/files/complexityprivacy_1.pdf), by Salil Vadhan
-- [Differential Privacy: From Theory to Practice](https://www.morganclaypool.com/doi/abs/10.2200/S00735ED1V01Y201609SPT018), by Ninghui Li, Min Lyu, Dong Su, Weining Yang
 
 ## 5.3 DP Courses
 
@@ -309,10 +357,20 @@ Libraries that can be used to implement applications using (Fully) Homomorphic E
 - [PyDP](https://github.com/OpenMined/PyDP) - OpenMined's Python DP library built on top of Google's
 - [PipelineDP](https://github.com/OpenMined/PipelineDP) - OpenMined's library for applying DP aggregations to large datasets
 - [OpenDP](https://github.com/opendp) - A modular collection of algorithms for building privacy-preserving applications
+- [dp-transformers](https://github.com/microsoft/dp-transformers) - Differentially private fine-tuning for Hugging Face Transformers built on PyTorch and Opacus.
+- [JAX Privacy](https://github.com/google-parfait/jax_privacy) - Google's JAX library for differentially private machine learning and LLM training.
 
 # 6 Zero-Knowledge Proof (ZKP)
 - [简洁非交互零知识证明综述, 密码学报'22](http://www.jcr.cacrnet.org.cn/CN/Y2022/V9/I3/379)
 - [zk mooc](https://zk-learning.org/)
+- [EZKL](https://github.com/zkonduit/ezkl) - Engine for proving inference of deep learning models and ONNX computational graphs in zk-SNARKs (ZKML).
+- [DeepProve](https://github.com/Lagrange-Labs/deep-prove) - High-performance ZKML framework for proving neural network inference.
+- [Jolt](https://github.com/a16z/jolt) - Open-source lookup-based zkVM from a16z crypto.
+- [Jolt Atlas](https://github.com/ICME-Lab/jolt-atlas) - Jolt zkVM adapted by ICME Labs for verifiable machine learning inference.
+- [RISC Zero](https://github.com/risc0/risc0) - General-purpose RISC-V zkVM based on zk-STARKs for verifiable compute and ML inference.
+- [SP1](https://github.com/succinctlabs/sp1) - High-performance open-source RISC-V zkVM for verifiable Rust programs and inference workloads.
+- [Expander](https://github.com/PolyhedraZK/Expander) - Open-source GKR prover designed for large-scale parallel verifiable computation and ML.
+- [EMP-ZK](https://github.com/emp-toolkit/emp-zk) - Efficient interactive zero-knowledge proofs from the EMP-toolkit suite.
 
 # 7 Privacy-Preserving Machine Learning (PPML)
 
@@ -388,10 +446,30 @@ Libraries that can be used to implement applications using (Fully) Homomorphic E
 * [Piranha: A GPU platform for secure computation, USENIX Security'22](https://www.usenix.org/conference/usenixsecurity22/presentation/watson)
 * [Secure Quantized Training for Deep Learning, ICML'22](https://arxiv.org/abs/2107.00501)
 * [Prio+: Privacy Preserving Aggregate Statistics via Boolean Shares, ePrint'22](https://eprint.iacr.org/2021/576)
+* [O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference, arXiv'26](https://arxiv.org/abs/2612.25731)
+* [BOLT-KV: Rethinking KV Movement in Confidential LLM Serving, arXiv'26](https://arxiv.org/abs/2612.22447)
+* [Bifrost: Hybrid TEE-FHE Inference for Privacy-Preserving Transformer and LLM Serving, arXiv'26](https://arxiv.org/abs/2606.17421)
+* [TAMI-MPC: Trusted Acceleration of Minimal-Interaction MPC for Efficient Nonlinear Inference, arXiv'26](https://arxiv.org/abs/2603.24861)
+* [Nyx: Sub-Second Non-Interactive Homomorphic LLM Inference on a Single GPU, arXiv'26](https://arxiv.org/abs/2612.41522)
+* [CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming, arXiv'26](https://arxiv.org/abs/2612.19702)
+* [Chameleon: Compute in HE, Re-encode via MPC for Private Transformer Inference, arXiv'26](https://arxiv.org/abs/2612.11328)
+* [TurboFHE: An Efficient and Scalable Multi-GPU Framework for Homomorphic LLM Inference, arXiv'26](https://arxiv.org/abs/2611.29244)
+* [TAU: Fast Secure Transformer Inference Using Only Generic MPC Correlations, ePrint'26](https://eprint.iacr.org/2026/3542)
+* [Wrap-Around Attacks on Private Neural Network Inference, ePrint'26](https://eprint.iacr.org/2026/3508)
+* [Private and Verifiable Outsourcing of Open-Weight LLM Inference, ePrint'26](https://eprint.iacr.org/2026/1849)
+* [Hyperion: Private Token Sampling with Homomorphic Encryption, ePrint'25](https://eprint.iacr.org/2025/2318)
+* [Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference, arXiv'26](https://arxiv.org/abs/2612.06368)
+* [zk-Sable: Per-Client Zero-Knowledge Proofs of Batched, Bit-Exact LLM Inference with Open Weights, arXiv'26](https://arxiv.org/abs/2612.01392)
+* [Scalable zkSNARKs for Matrix Computations: A Generic Framework for Verifiable Deep Learning, ePrint'25](https://eprint.iacr.org/2025/1646)
+* [Profile-DP: Differential Privacy for User-Controlled Profile Release in Personalized LLM Inference, arXiv'26](https://arxiv.org/abs/2610.27213)
+* [DP-MIND: Differentially Private Memory-Guided Long-Context Inference, arXiv'26](https://arxiv.org/abs/2610.13132)
+* [Post-Quantum Migration of a Deployed Web Platform: Key-Storage Repair, ML-DSA Attestation and Remote Readiness Measurement, arXiv'26](https://arxiv.org/abs/2612.41225)
 
 ## 7.2 Survey
 
 * [Privacy Computing Meets Metaverse: Necessity, Taxonomy and Challenges](https://arxiv.org/abs/2304.11643)
+* [SoK: Private LLM Inference using Approximate Homomorphic Encryption, ePrint'26](https://eprint.iacr.org/2026/935)
+* [Privacy-Preserving LLM Inference in Practice: A Comparative Survey of Techniques, Trade-Offs, and Deployability, ePrint'26](https://eprint.iacr.org/2026/105)
 * [机器学习隐私保护研究综述, 软件学报'20](http://www.jos.org.cn/jos/article/abstract/6052)
 * [安全多方计算及其在机器学习中的应用, 计算机研究与发展'21](https://crad.ict.ac.cn/CN/10.7544/issn1000-1239.2021.20210626)
 

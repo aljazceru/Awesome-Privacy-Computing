@@ -235,7 +235,6 @@
 - [tinfoil-go](https://github.com/tinfoilsh/tinfoil-go) - Go OpenAI-compatible client with client-side TEE attestation verification and encrypted transport.
 - [tinfoil-js](https://github.com/tinfoilsh/tinfoil-js) - TypeScript/JavaScript OpenAI-compatible client with browser and Node TEE attestation verification.
 - [modelwrap](https://github.com/tinfoilsh/modelwrap) - Reproducible `dm-verity` read-only packaging for Hugging Face models in confidential VMs.
-- [CIRCL](https://github.com/cloudflare/circl) - Cloudflare's Go cryptographic library with post-quantum ML-KEM, X-Wing hybrid KEM, and HPKE primitives.
 
 # 4 Homomorphic Encryption (HE)
 
@@ -282,7 +281,6 @@ Libraries that can be used to implement applications using (Fully) Homomorphic E
 - [Faster packed homomorphic operations and efficient circuit bootstrapping for TFHE, ASIACRYPT'17](http://link.springer.com/10.1007/978-3-319-70694-8_14)
 - [Homomorphic Encryption for Arithmetic of Approximate Numbers, ASIACRYPT'17](http://link.springer.com/10.1007/978-3-319-70694-8_15)
 - [A Full RNS Variant of FV Like Somewhat Homomorphic Encryption Schemes, SAC'17](http://link.springer.com/10.1007/978-3-319-69453-5_23)
-- [Faster packed homomorphic operations and efficient circuit bootstrapping for TFHE, ASIACRYPT'17](https://doi.org/10.1007/978-3-319-70694-8_14)
 - [Faster homomorphic linear transformations in HElib, CRYPTO'18](http://link.springer.com/10.1007/978-3-319-96884-1_4)
 - [Bootstrapping for Approximate Homomorphic Encryption, EUROCRYPT'18](https://link.springer.com/chapter/10.1007/978-3-319-78381-9_14)
 - [An Improved RNS Variant of the BFV Homomorphic Encryption Scheme, CT-RSA'19](http://link.springer.com/10.1007/978-3-030-12612-4_5)
@@ -463,7 +461,6 @@ Libraries that can be used to implement applications using (Fully) Homomorphic E
 * [Scalable zkSNARKs for Matrix Computations: A Generic Framework for Verifiable Deep Learning, ePrint'25](https://eprint.iacr.org/2025/1646)
 * [Profile-DP: Differential Privacy for User-Controlled Profile Release in Personalized LLM Inference, arXiv'26](https://arxiv.org/abs/2610.27213)
 * [DP-MIND: Differentially Private Memory-Guided Long-Context Inference, arXiv'26](https://arxiv.org/abs/2610.13132)
-* [Post-Quantum Migration of a Deployed Web Platform: Key-Storage Repair, ML-DSA Attestation and Remote Readiness Measurement, arXiv'26](https://arxiv.org/abs/2612.41225)
 
 ## 7.2 Survey
 
